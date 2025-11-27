@@ -1,5 +1,5 @@
 Aquí va el proyecto a implementar.
 
-## Índice de navegación
+## Definición del proyecto
 
 [Definición del proyecto](/proyecto.md)
